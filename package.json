@@ -1,0 +1,7 @@
+{
+  "name": "Publicación de aplicaciones node en Render",
+  "packageManager": "yarn@4.9.1",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
